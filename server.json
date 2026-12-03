@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.theluckystrike/wikimedia-pageviews-brand-trends-mcp",
+  "title": "Wikimedia Pageviews Brand Trends MCP",
+  "description": "Live Wikipedia pageviews for brand attention share, article traffic trends, top pages, and country rankings.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/theluckystrike/wikimedia-pageviews-brand-trends-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://www.mcpstamp.com/free-servers/wikimedia-pageviews-brand-trends-mcp/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://wikimedia-pageviews-brand-trends-mcp.lipmichal.workers.dev/mcp"
+    }
+  ]
+}

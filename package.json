@@ -1,0 +1,55 @@
+{
+  "name": "wikimedia-pageviews-brand-trends-mcp",
+  "version": "1.0.0",
+  "description": "Live Wikimedia REST Pageviews API for brand attention share, article traffic trends, top viewed Wikipedia pages, project totals, and country rankings over MCP.",
+  "type": "module",
+  "license": "MIT",
+  "author": "theluckystrike",
+  "mcpName": "io.github.theluckystrike/wikimedia-pageviews-brand-trends-mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/theluckystrike/wikimedia-pageviews-brand-trends-mcp"
+  },
+  "homepage": "https://www.mcpstamp.com/free-servers/wikimedia-pageviews-brand-trends-mcp/",
+  "bin": {
+    "wikimedia-pageviews-brand-trends-mcp": "dist/stdio.js"
+  },
+  "main": "dist/stdio.js",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && vitest run",
+    "start": "node dist/stdio.js",
+    "deploy": "wrangler deploy --config wrangler.toml",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0",
+    "vitest": "^3.2.0"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "wikimedia",
+    "wikipedia",
+    "pageviews",
+    "brand-trends",
+    "market-research",
+    "attention",
+    "analytics",
+    "cloudflare-workers"
+  ]
+}
